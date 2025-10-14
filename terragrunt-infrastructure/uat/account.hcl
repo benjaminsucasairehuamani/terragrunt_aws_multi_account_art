@@ -2,5 +2,5 @@
 # env.hcl configuration.
 locals {
   account_name   = "pe-ibk-aws-cross-uat-01"
-  aws_account_id = "664418951368" # TODO: replace me with your AWS account ID!
+  aws_account_id = "183295434072" # TODO: replace me with your AWS account ID!
 }
